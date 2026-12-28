@@ -17,14 +17,14 @@ source = "bio.md"
 title = "About"
 
 [[sections]]
+id = "highlights"
+type = "list"
+title = "Research Highlights"
+source = "news.toml"
+
+[[sections]]
 id = "featured_publications"
 type = "publications"
 title = "Selected Publications"
 filter = "selected"
 limit = 4
-
-[[sections]]
-id = "highlights"
-type = "list"
-title = "Research Highlights"
-source = "news.toml"

@@ -17,14 +17,14 @@ source = "bio.md"
 title = "关于我"
 
 [[sections]]
+id = "highlights"
+type = "list"
+title = "研究亮点"
+source = "news.toml"
+
+[[sections]]
 id = "featured_publications"
 type = "publications"
 title = "精选论文"
 filter = "selected"
 limit = 4
-
-[[sections]]
-id = "highlights"
-type = "list"
-title = "研究亮点"
-source = "news.toml"
