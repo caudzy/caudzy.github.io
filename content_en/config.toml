@@ -12,8 +12,8 @@ title = "AI + Biochemistry Algorithm Engineer"
 institution = "Dual Degree in Bioengineering & Computer Science and Technology, China Agricultural University"
 
 [social]
-location = "Beijing, China"
-location_details = ["Beijing, China"]
+location = "Hangzhou, China"
+location_details = ["Hangzhou, China"]
 
 [[navigation]]
 title = "About"
@@ -48,3 +48,9 @@ color = "steelblue"
 name = "First author"
 label = "First author"
 color = "goldenrod"
+
+[[links]]
+label = "Email"
+url = "mailto:dzycau@163.com"
+detail = "dzycau@163.com"
+icon = "mail"

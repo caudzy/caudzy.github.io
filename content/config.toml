@@ -17,9 +17,14 @@ avatar = "/bio.jpg"
 avatar_shape = "rounded"
 
 [social]
-email = "dzycau@163.com"
-location = "北京，中国"
-location_details = ["北京，中国"]
+location = "中国杭州"
+location_details = ["中国杭州"]
+
+[[links]]
+label = "邮箱"
+url = "mailto:dzycau@163.com"
+detail = "dzycau@163.com"
+icon = "mail"
 
 [features]
 enable_likes = false
