@@ -4,8 +4,8 @@
 title = "邓志扬"
 description = "邓志扬，AI + 生物化学算法工程师，本科与硕士毕业于中国农业大学，获生物工程与计算机科学与技术双学位。研究聚焦 AI + 多肽设计、AI + 酶设计、AI + 小分子发现与 AI虚拟细胞。"
 favicon = "/favicon.svg"
-# 上线后填写你的网站地址，RSS、搜索引擎与分享预览需要它
-# url = "https://你的用户名.github.io"
+# 网站地址，用于 sitemap、搜索引擎与分享预览
+url = "https://caudzy.github.io"
 last_updated = "2026 年 12 月"
 
 [author]
