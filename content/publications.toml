@@ -1,0 +1,11 @@
+type = "publication"
+title = "论文"
+description = "我撰写与参与的论文与发明专利。"
+source = "publications.bib"
+
+filters = ["search", "year", "type", "keywords"]
+max_authors = 6
+short_venues = true
+paper_pages = true
+previews = "none"
+order = "newest"

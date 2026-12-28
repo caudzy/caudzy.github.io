@@ -1,0 +1,30 @@
+type = "about"
+title = "关于我"
+
+[profile]
+research_interests = [
+  "AI + 多肽设计",
+  "AI + 酶设计",
+  "生物化学实验方法",
+  "AI + 小分子发现",
+  "AI虚拟细胞"
+]
+
+[[sections]]
+id = "about"
+type = "markdown"
+source = "bio.md"
+title = "关于我"
+
+[[sections]]
+id = "featured_publications"
+type = "publications"
+title = "精选论文"
+filter = "selected"
+limit = 4
+
+[[sections]]
+id = "highlights"
+type = "list"
+title = "研究亮点"
+source = "news.toml"

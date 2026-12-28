@@ -1,0 +1,50 @@
+# English translation of the site settings. Anything not set here falls back to content/config.toml.
+
+[site]
+title = "Zhiyang Deng"
+description = "Zhiyang Deng is an AI + biochemistry algorithm engineer with a dual degree in Bioengineering and Computer Science and Technology and a master's degree from China Agricultural University. His work spans AI + peptide design, AI + enzyme design, AI + small-molecule discovery, and AI virtual cells."
+last_updated = "December 2026"
+
+[author]
+name = "Zhiyang Deng"
+aliases = ["邓志扬", "Z. Deng", "Zhiyang Deng"]
+title = "AI + Biochemistry Algorithm Engineer"
+institution = "Dual Degree in Bioengineering & Computer Science and Technology, China Agricultural University"
+
+[social]
+location = "Beijing, China"
+location_details = ["Beijing, China"]
+
+[[navigation]]
+title = "About"
+type = "page"
+target = "about"
+href = "/"
+
+[[navigation]]
+title = "Research"
+type = "page"
+target = "research"
+href = "/research"
+
+[[navigation]]
+title = "Publications"
+type = "page"
+target = "publications"
+href = "/publications"
+
+[footer]
+text = "© 2026 Zhiyang Deng"
+
+[[badges]]
+name = "Q1"
+color = "#0a7d4f"
+
+[[badges]]
+name = "Q2"
+color = "steelblue"
+
+[[badges]]
+name = "First author"
+label = "First author"
+color = "goldenrod"

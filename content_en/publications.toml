@@ -1,0 +1,11 @@
+type = "publication"
+title = "Publications"
+description = "Peer-reviewed papers and an invention patent."
+source = "publications.bib"
+
+filters = ["search", "year", "type", "keywords"]
+max_authors = 6
+short_venues = true
+paper_pages = true
+previews = "none"
+order = "newest"

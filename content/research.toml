@@ -1,0 +1,83 @@
+title = "研究"
+description = "从生物化学问题出发，用算法求解，再回到湿实验验证——AI + 生物化学的落地闭环。"
+
+[[sections]]
+id = "highlights"
+type = "cards"
+title = "研究亮点"
+columns = 2
+
+[[sections.items]]
+title = "AI 设计 ENaC 受体激动肽"
+subtitle = "线性肽"
+date = "2026"
+content = "基于 ESM2 实现多肽的特征提取，完成 4 条激动肽的设计，属于线性肽方向；参与实验设计，结果均被实验验证成功。**成果：** 发明专利 1 篇（已受理）；论文返修中（SCI 一区，IF = 10.4）。"
+icon = "dna"
+width = "full"
+badges = ["4 条均被实验验证"]
+tags = ["线性肽", "ESM2", "多肽设计", "发明专利"]
+
+[[sections.items]]
+title = "针对 ACE 靶点的流匹配多肽生成模型与 ADME 过滤"
+subtitle = "线性肽生成"
+date = "2025"
+content = "目前主流多肽生成模型对 10 个氨基酸以内多肽的生成能力乏力。针对 ACE 靶点已有的活性多肽，通过模拟对接获得批量的多肽构象，训练流匹配模型生成大量针对 ACE 的抑制剂多肽，并利用训练的 ADME 预测模型进行过滤，等待合成验证中。"
+icon = "cpu"
+badges = ["生成 + ADME 过滤"]
+tags = ["流匹配", "多肽生成", "分子对接", "ADME 预测"]
+
+[[sections.items]]
+title = "基于预训练与迁移学习的降血压肽（ACE 抑制肽）筛选"
+subtitle = "AI 算法 + 实验部分"
+date = "2025"
+content = "整合预训练 GRU 序列表征与分子对接，构建 ACE 抑制肽的虚拟筛选策略，并引入迁移学习提升筛选效率。**成果：** 湿实验验证阳性率 **4/7**；发表于 IF = 10.4 的一区论文，本人为第二作者，负责算法与部分实验。"
+icon = "flask-conical"
+badges = ["阳性率 4/7"]
+tags = ["ACE 抑制肽", "预训练 GRU", "迁移学习", "分子对接"]
+links = [{ label = "论文", url = "/publications/he2025gru", icon = "file-text" }]
+
+[[sections.items]]
+title = "AI 药物发现平台从 0 到 1 搭建（小分子）"
+subtitle = "小分子"
+date = "2025"
+content = "针对指定靶点完成 AI 药物发现平台的搭建与实验落地，发现十余个苗头化合物，实验验证成功率 **30%**。**成果：** 撰写发明专利 2 篇，目前均处于实质性审查阶段。"
+icon = "briefcase"
+badges = ["成功率 30%"]
+tags = ["小分子", "苗头化合物", "平台搭建", "发明专利"]
+
+[[sections.items]]
+title = "蛋白质语言模型提取特征构建对比学习模型实现酶序列筛选"
+subtitle = "AI + 蛋白质"
+date = "2024"
+content = "结合对比学习模型与蛋白质工程、分子生物学实验，完成蛋白质谷氨酰胺酶的定向筛选，并用于蛋白质的酶法改造研究。"
+icon = "microscope"
+badges = ["对比学习"]
+tags = ["蛋白质语言模型", "对比学习", "酶筛选", "分子生物学"]
+
+[[sections.items]]
+title = "AI + 酶挖掘"
+subtitle = "AI + 酶"
+date = "2024"
+content = "挖掘多铜氧化酶、酯酶与 Cas 酶三类候选酶，湿实验证明成功率分别为 **100%、100%、40%**。"
+icon = "dna"
+badges = ["100% / 100% / 40%"]
+tags = ["多铜氧化酶", "酯酶", "Cas 酶", "酶工程"]
+
+[[sections.items]]
+title = "全球首届人工智能药物设计竞赛（清华大学主办）"
+subtitle = "竞赛"
+date = "2023"
+content = "参加清华大学主办的全球首届人工智能药物设计竞赛，取得全球第 **47 名**的成绩。"
+icon = "trophy"
+badges = ["全球第 47 名"]
+tags = ["AI 药物设计", "竞赛", "清华大学"]
+
+[[sections.items]]
+title = "计算机视觉应用于食品的营养成分监测、多酚的定量监测"
+subtitle = "计算机视觉 + 食品"
+date = "2019–2022"
+content = "2019~2022 年，将计算机视觉应用于食品的营养成分监测与多酚的定量监测。"
+icon = "camera"
+width = "full"
+badges = ["计算机视觉"]
+tags = ["食品", "营养成分", "多酚", "定量监测"]

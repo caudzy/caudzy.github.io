@@ -1,0 +1,33 @@
+# Research highlights, newest first
+
+[[news]]
+date = "2026"
+content = "**AI Design of ENaC Receptor Agonist Peptides** (linear peptides): used ESM2 for peptide feature extraction and designed four agonist peptides; contributed to experimental design, and all were validated experimentally. Output: one invention patent (accepted); manuscript under revision (SCI Q1, IF = 10.4)."
+
+[[news]]
+date = "2025"
+content = "**Flow-Matching Peptide Generation for ACE with ADME Filtering** (linear-peptide generation): current peptide generation models are weak on peptides shorter than ten amino acids. Starting from known ACE-targeting active peptides, we generated peptide conformations by simulated docking, trained a flow-matching model to produce large libraries of ACE-inhibitory candidates, and filtered them with a trained ADME prediction model. Candidates await synthesis and validation."
+
+[[news]]
+date = "2025"
+content = "**Pre-trained and Transfer-Learning Virtual Screening of ACE-Inhibitory Peptides** (AI algorithms + experiments): integrated a pre-trained GRU sequence representation with molecular docking, and added transfer learning to improve screening efficiency. Wet-lab positive rate: **4/7**. Published in a [Q1 paper](/publications/he2025gru) (IF = 10.4) as second author, responsible for algorithms and part of the experiments."
+
+[[news]]
+date = "2025"
+content = "**Building an AI Drug Discovery Platform from 0 to 1 (Small Molecules)**: built the platform for a designated target and carried it through experimental validation, discovering more than ten hit compounds with a **30%** experimental success rate. Filed two invention patents, both under substantive examination."
+
+[[news]]
+date = "2024"
+content = "**Contrastive Learning on Protein Language Model Features for Enzyme Sequence Screening** (AI + proteins): combined a contrastive learning model with protein engineering and molecular biology experiments for directed screening of protein-glutaminase, then applied it to enzymatic protein modification."
+
+[[news]]
+date = "2024"
+content = "**AI + Enzyme Mining**: mined candidate enzymes across multicopper oxidases, esterases, and Cas enzymes, with wet-lab validation success rates of **100% / 100% / 40%**."
+
+[[news]]
+date = "2023"
+content = "**First Global AI Drug Design Competition** (hosted by Tsinghua University): ranked **47th** globally."
+
+[[news]]
+date = "2019–2022"
+content = "**Computer Vision for Nutritional Component Monitoring and Polyphenol Quantification in Food**"

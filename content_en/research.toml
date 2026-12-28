@@ -1,0 +1,83 @@
+title = "Research"
+description = "Starting from biochemical questions, solving them with algorithms, and returning to wet-lab validation—a complete AI + biochemistry loop."
+
+[[sections]]
+id = "highlights"
+type = "cards"
+title = "Research Highlights"
+columns = 2
+
+[[sections.items]]
+title = "AI Design of ENaC Receptor Agonist Peptides"
+subtitle = "Linear peptides"
+date = "2026"
+content = "Used ESM2 for peptide feature extraction and designed four agonist peptides in the linear-peptide modality; contributed to experimental design, and all designs were validated experimentally. **Output:** one invention patent (accepted); manuscript under revision (SCI Q1, IF = 10.4)."
+icon = "dna"
+width = "full"
+badges = ["4/4 experimentally validated"]
+tags = ["Linear peptides", "ESM2", "Peptide design", "Invention patent"]
+
+[[sections.items]]
+title = "Flow-Matching Peptide Generation for ACE with ADME Filtering"
+subtitle = "Linear-peptide generation"
+date = "2025"
+content = "Current peptide generation models struggle with peptides under ten amino acids. Starting from known ACE-targeting active peptides, we generated peptide conformations by simulated docking, trained a flow-matching model to generate large libraries of ACE-inhibitory peptides, and filtered them with a trained ADME prediction model. Candidates await synthesis and validation."
+icon = "cpu"
+badges = ["Generation + ADME filtering"]
+tags = ["Flow matching", "Peptide generation", "Molecular docking", "ADME prediction"]
+
+[[sections.items]]
+title = "Pre-trained and Transfer-Learning Virtual Screening of ACE-Inhibitory Peptides"
+subtitle = "AI algorithms + experiments"
+date = "2025"
+content = "Integrated a pre-trained GRU sequence representation with molecular docking to build a virtual-screening strategy for ACE-inhibitory peptides, adding transfer learning to improve screening efficiency. **Output:** wet-lab positive rate **4/7**; published in a Q1 journal (IF = 10.4) as second author, responsible for algorithms and part of the experiments."
+icon = "flask-conical"
+badges = ["4/7 positive in vitro"]
+tags = ["ACE-inhibitory peptides", "Pre-trained GRU", "Transfer learning", "Molecular docking"]
+links = [{ label = "Paper", url = "/publications/he2025gru", icon = "file-text" }]
+
+[[sections.items]]
+title = "Building an AI Drug Discovery Platform from 0 to 1 (Small Molecules)"
+subtitle = "Small molecules"
+date = "2025"
+content = "Built an AI drug discovery platform for a designated target and carried it through experimental validation, discovering more than ten hit compounds with a **30%** experimental success rate. **Output:** two invention patents filed, both under substantive examination."
+icon = "briefcase"
+badges = ["30% success rate"]
+tags = ["Small molecules", "Hit compounds", "Platform building", "Invention patents"]
+
+[[sections.items]]
+title = "Contrastive Learning on Protein Language Model Features for Enzyme Sequence Screening"
+subtitle = "AI + proteins"
+date = "2024"
+content = "Combined a contrastive learning model with protein engineering and molecular biology experiments to perform directed screening of protein-glutaminase, and applied the results to enzymatic protein modification."
+icon = "microscope"
+badges = ["Contrastive learning"]
+tags = ["Protein language models", "Contrastive learning", "Enzyme screening", "Molecular biology"]
+
+[[sections.items]]
+title = "AI + Enzyme Mining"
+subtitle = "AI + enzymes"
+date = "2024"
+content = "Mined candidate enzymes across three classes—multicopper oxidases, esterases, and Cas enzymes—with wet-lab validation success rates of **100%, 100%, and 40%**."
+icon = "dna"
+badges = ["100% / 100% / 40%"]
+tags = ["Multicopper oxidases", "Esterases", "Cas enzymes", "Enzyme engineering"]
+
+[[sections.items]]
+title = "First Global AI Drug Design Competition (Hosted by Tsinghua University)"
+subtitle = "Competition"
+date = "2023"
+content = "Participated in the first global AI drug design competition hosted by Tsinghua University and ranked **47th** globally."
+icon = "trophy"
+badges = ["47th globally"]
+tags = ["AI drug design", "Competition", "Tsinghua University"]
+
+[[sections.items]]
+title = "Computer Vision for Nutritional Component Monitoring and Polyphenol Quantification in Food"
+subtitle = "Computer vision + food"
+date = "2019–2022"
+content = "From 2019 to 2022, applied computer vision to nutritional component monitoring and polyphenol quantification in food."
+icon = "camera"
+width = "full"
+badges = ["Computer vision"]
+tags = ["Food", "Nutritional components", "Polyphenols", "Quantitative monitoring"]

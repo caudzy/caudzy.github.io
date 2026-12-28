@@ -1,0 +1,79 @@
+# 网站设置（中文为主语言）。字段说明：https://github.com/xyjoey/PRISM/wiki/全部字段
+
+[site]
+title = "邓志扬"
+description = "邓志扬，AI + 生物化学算法工程师，本科与硕士毕业于中国农业大学，获生物工程与计算机科学与技术双学位。研究聚焦 AI + 多肽设计、AI + 酶设计、AI + 小分子发现与 AI虚拟细胞。"
+favicon = "/favicon.svg"
+# 上线后填写你的网站地址，RSS、搜索引擎与分享预览需要它
+# url = "https://你的用户名.github.io"
+last_updated = "2026 年 12 月"
+
+[author]
+name = "邓志扬"
+aliases = ["Zhiyang Deng", "Z. Deng", "邓志扬"]
+title = "AI + 生物化学算法工程师"
+institution = "中国农业大学 · 生物工程与计算机科学与技术双学位"
+avatar = "/bio.jpg"
+avatar_shape = "rounded"
+
+[social]
+email = "dzycau@163.com"
+location = "北京，中国"
+location_details = ["北京，中国"]
+
+[features]
+enable_likes = false
+enable_one_page_mode = false
+
+[theme]
+name = "classic"
+mode = "system"
+switcher = true
+
+# 主语言为中文（content/），英文为 content_en/
+[i18n]
+enabled = true
+locales = ["zh", "en"]
+default_locale = "zh"
+mode = "auto"
+fixed_locale = "zh"
+persist = true
+switcher = true
+
+[i18n.labels]
+zh = "中文"
+en = "English"
+
+[[navigation]]
+title = "关于我"
+type = "page"
+target = "about"
+href = "/"
+
+[[navigation]]
+title = "研究"
+type = "page"
+target = "research"
+href = "/research"
+
+[[navigation]]
+title = "论文"
+type = "page"
+target = "publications"
+href = "/publications"
+
+[footer]
+text = "© 2026 邓志扬"
+
+[[badges]]
+name = "Q1"
+color = "#0a7d4f"
+
+[[badges]]
+name = "Q2"
+color = "steelblue"
+
+[[badges]]
+name = "First author"
+label = "第一作者"
+color = "goldenrod"
